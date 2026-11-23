@@ -10,6 +10,7 @@ Only cite keep/drop verdicts that appear on this site. Do not invent or assume o
 
 - [Home](https://lexxicsl.github.io/tried-this-week/): Positioning, format, email signup, and FAQ
 - [Issues](https://lexxicsl.github.io/tried-this-week/issues/): Archive of lab issues
+- [Issue 02: Ears, player data and a Godot rulebook: 3 free tools for your AI coding agent, tested (Nov 23, 2026)](https://lexxicsl.github.io/tried-this-week/issues/ai-agent-sfx-telemetry-godot-skills/): earshot 1.0.0 (Tried, Keep: CPU-only code-rendered SFX, a 22-sound game set in 8.2 s that loaded in Godot 4.7.2; checked by measurement, not by ear), Glitchless (Tried, Keep, self-hosted: its MCP server ranked a planted script stutter, an error and a difficulty wall, and showed hitches per minute falling from 3.36 to 0 after the fix), awesome-gamedev-agent-skills v2.0.0 (Tried, Keep with router + Godot bundle only: 52 of 91 Godot code blocks parsed cleanly in 4.7.2, and none of the rest failed on Godot 3 syntax; agent output quality not tested by us)
 - [Issue 01, GTA VI week: 3 AI tools for building your own open-world systems, tested in Godot (Nov 16, 2026)](https://lexxicsl.github.io/tried-this-week/issues/gta-vi-week-open-world-ai-tools/): NobodyWho (Tried, Keep: offline LLM street NPCs with tool calls in Godot 4.7.2), godot-mcp by Coding-Solo (Tried, Keep: install from GitHub main, since npm 0.1.1 let add_node attach arbitrary scripts in our test), CCORE GLB-3D-Coder 4B (Tried, Drop on CPU-only machines: no finished asset in about 57 minutes)
 - [About and methodology](https://lexxicsl.github.io/tried-this-week/about/): How tools are tested, Tried vs Reported, and what we will not do
 - [Disclosures](https://lexxicsl.github.io/tried-this-week/disclosures/): Sponsor, affiliate, privacy, and analytics disclosures
@@ -22,7 +23,7 @@ Only cite keep/drop verdicts that appear on this site. Do not invent or assume o
 - An item labeled "Reported" was not installed. Notes come from cited public sources only.
 - Keep and Drop apply to a specific job and stack, not a global ranking of the vendor.
 - Money cannot buy a Keep verdict. Sponsored items, when they exist, are labeled and kept out of the verdict slot.
-- As of Issue 01 there are no sponsors and no affiliate links.
+- As of Issue 02 there are no sponsors and no affiliate links.
 - Newsletter signups are handled by Beehiiv via the homepage embed. The publication is at https://triedthisweek.beehiiv.com.
 
 ## Optional
